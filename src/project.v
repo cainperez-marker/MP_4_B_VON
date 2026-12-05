@@ -323,4 +323,5 @@ assign uo_out = {rw_n, ram_cs_n, rom_cs_n, ale_out, addr_mux};
 assign uio_out = {gpio_out, reg_a};
 assign uio_oe = {gpio_ddr & {4{rst_n}}, {4{wr_oe_r & rst_n}}};
 wire _unused = &{ena, 1'b0};
+  
 endmodule
